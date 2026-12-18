@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="292" viewBox="0 0 640 292" role="img" aria-label="Andreas&#x27;s terminal card. whoami Andreas - BSc Machine Learning &amp; Data Science, UCPH cat goal.txt ML/AI engineer in Denmark or Northern Europe ls stack/ python  sql  git  linux weather --cph dry in the last hour">
+<rect x="1" y="1" width="638" height="290" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="44" cy="22" r="6" fill="#ffbd2e"/><circle cx="64" cy="22" r="6" fill="#27c93f"/>
+<line x1="1" y1="40" x2="639" y2="40" stroke="#d0d7de"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve">
+<text x="24" y="66" fill="#1a7f37">$ whoami</text>
+<text x="24" y="92" fill="#24292f">Andreas - BSc Machine Learning &amp; Data Science, UCPH</text>
+<text x="24" y="118" fill="#1a7f37">$ cat goal.txt</text>
+<text x="24" y="144" fill="#24292f">ML/AI engineer in Denmark or Northern Europe</text>
+<text x="24" y="170" fill="#1a7f37">$ ls stack/</text>
+<text x="24" y="196" fill="#24292f">python  sql  git  linux</text>
+<text x="24" y="222" fill="#1a7f37">$ weather --cph</text>
+<text x="24" y="248" fill="#24292f">dry in the last hour</text>
+</g>
+<text x="616" y="276" text-anchor="end" font-family="monospace" font-size="10" fill="#24292f" opacity="0.6">rain data: DMI (CC BY 4.0)</text>
+</svg>
